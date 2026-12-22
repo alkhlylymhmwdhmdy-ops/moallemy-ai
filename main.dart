@@ -89,7 +89,7 @@ class HomePage extends StatelessWidget {
                 child: const Text('ابدأ حصة معايا'),
               ),
             ])),
-            Image.asset('assets/images/teacher_robot.png', width: 125, height: 155, fit: BoxFit.contain),
+            Image.asset('teacher_robot.png', width: 125, height: 155, fit: BoxFit.contain),
           ]),
         ),
         const SizedBox(height: 22),
